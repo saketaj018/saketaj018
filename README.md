@@ -1,37 +1,60 @@
-![Saket Kumar — DevOps Engineer working on Kubernetes, GitOps and reliability](banner.svg)
+![Saket Kumar | DevOps and platform engineering](banner.svg)
 
-I run production Kubernetes clusters on **AWS EKS and Google GKE**. My work spans the path from a code change to a healthy deployment, from building Jenkins pipelines and GitHub Actions workflows to investigating incidents on call.
+<p align="center">
+<a href="https://www.linkedin.com/in/saket-kumar-943095123/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Saket%20Kumar-1265AF?style=for-the-badge"></a>
+<a href="https://leetcode.com/u/saketrock018/"><img alt="LeetCode · saketrock018" src="https://img.shields.io/badge/LeetCode-saketrock018-FFA116?style=for-the-badge"></a>
+</p>
 
-[Pune, India · Connect on LinkedIn ↗](https://www.linkedin.com/in/saket-kumar-943095123/)
+I’m a DevOps engineer in Pune. I operate production **EKS and GKE** clusters, automate releases with **Argo CD** and **GitHub Actions**, and investigate incidents using metrics, logs and traces.
 
-## Interactive projects
+## Interactive labs
+
+Try a failure scenario, change one setting and see how the system responds. All four demos run in your browser with simulated data.
 
 <table>
-<tr><td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-### Pulse Triage · AIOps
+[![KubeRollout](kube-rollout.svg)](https://saketaj018.github.io/kube-rollout/)
 
-**Which service slowed down first?**
+What happens if every new pod fails its readiness probe? Adjust surge capacity and export a Deployment manifest.
 
-Follow a latency spike from the database to the gateway. Tune a robust anomaly detector and see why a single spike doesn’t trigger an incident.
+[**Open lab ↗**](https://saketaj018.github.io/kube-rollout/) · [Source code](https://github.com/saketaj018/kube-rollout)
 
-[**Investigate an incident ↗**](https://saketaj018.github.io/pulse-triage/) · [Code](https://github.com/saketaj018/pulse-triage)
+</td>
+<td width="50%" valign="top">
 
-</td><td width="50%" valign="top">
+[![KubeScale](kube-scale.svg)](https://saketaj018.github.io/kube-scale/)
 
-### Forecast Gate · MLOps
+Send a traffic burst through an autoscaling simulation. Find the replica ceiling and export an HPA manifest.
 
-**Should this model ship?**
+[**Open lab ↗**](https://saketaj018.github.io/kube-scale/) · [Source code](https://github.com/saketaj018/kube-scale)
 
-Train a traffic forecast and compare it with yesterday’s demand. Move the daily peak by two hours and see whether the candidate still earns a release.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[**Run the evaluation ↗**](https://saketaj018.github.io/forecast-gate/) · [Code](https://github.com/saketaj018/forecast-gate)
+[![Pulse Triage](pulse-triage.svg)](https://saketaj018.github.io/pulse-triage/)
 
-</td></tr></table>
+Trace a slowdown across three services and tune a detector to ignore isolated spikes.
 
-Both demos run in your browser with synthetic data. You can export the results as JSON.
+[**Open lab ↗**](https://saketaj018.github.io/pulse-triage/) · [Source code](https://github.com/saketaj018/pulse-triage)
 
-## What I work on
+</td>
+<td width="50%" valign="top">
+
+[![Forecast Gate](forecast-gate.svg)](https://saketaj018.github.io/forecast-gate/)
+
+Shift the traffic peak and see when a trained model loses to yesterday’s forecast.
+
+[**Open lab ↗**](https://saketaj018.github.io/forecast-gate/) · [Source code](https://github.com/saketaj018/forecast-gate)
+
+</td>
+</tr>
+</table>
+
+## Production experience
 
 | Area | Hands-on experience |
 | --- | --- |
@@ -40,4 +63,3 @@ Both demos run in your browser with synthetic data. You can export the results a
 | Infrastructure | Terraform modules, Ansible playbooks and Linux build agents |
 | Reliability | Prometheus alerts, Grafana dashboards, Datadog traces and blameless incident reviews |
 | Developer tools | Python, Bash and Groovy automation, React and TypeScript portal plugins |
-
