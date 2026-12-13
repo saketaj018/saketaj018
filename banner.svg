@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="960" height="216">
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#39506c"/></pattern></defs>
+<rect width="960" height="216" rx="18" fill="#091321"/><rect x="480" width="480" height="216" fill="url(#g)"/>
+<g font-family="Verdana, sans-serif"><text x="42" y="58" font-size="15" letter-spacing="4" fill="#55e4c1">DEVOPS ENGINEER</text><text x="39" y="124" font-size="58" font-weight="bold" fill="#f1f7ff">Saket Kumar</text><text x="42" y="168" font-size="21" fill="#b2c6df">Kubernetes · GitOps · Reliability</text></g>
+<g fill="none" stroke-width="4" stroke-linejoin="round"><path stroke="#baa6ff" d="M516 156H600L632 124H700L764 60H900"/><path stroke="#55e4c1" d="M516 108H600L632 76H700L780 156H900"/>
+<g fill="#091321" stroke="#55e4c1"><circle cx="600" cy="108" r="9"/><circle cx="700" cy="76" r="9"/><circle cx="900" cy="156" r="9"/></g><g fill="#091321" stroke="#baa6ff"><circle cx="600" cy="156" r="9"/><circle cx="700" cy="124" r="9"/><circle cx="900" cy="60" r="9"/></g></g></svg>
