@@ -11,10 +11,10 @@ I’m a DevOps engineer in Pune. I operate production **EKS and GKE** clusters, 
 
 | Project | What you can test |
 | --- | --- |
-| [**DrainWise**](https://github.com/saketaj018/drainwise) · [Sample input](https://github.com/saketaj018/drainwise/blob/main/examples/demo.jsonl) | Can the remaining Kubernetes nodes absorb a drained node’s pods? This offline planner checks CPU, memory and zone constraints, then backtracks when a placement blocks another pod. |
-| [**BurnScope**](https://github.com/saketaj018/burnscope) · [Sample input](https://github.com/saketaj018/burnscope/blob/main/examples/demo.jsonl) | Is a service spending its error budget too quickly? This streaming monitor compares four time windows, flags fast and slow burn, and detects gaps in telemetry. |
+| [**DrainWise ↗**](https://saketaj018.github.io/drainwise/) · [Source](https://github.com/saketaj018/drainwise) | Can the remaining Kubernetes nodes absorb a drained node’s pods? This offline planner checks CPU, memory and zone constraints, then backtracks when a placement blocks another pod. |
+| [**BurnScope ↗**](https://saketaj018.github.io/burnscope/) · [Source](https://github.com/saketaj018/burnscope) | Is a service spending its error budget too quickly? This streaming monitor compares four time windows, flags fast and slow burn, and detects gaps in telemetry. |
 
-Both command-line tools read JSON Lines and emit a JSON result for each record. You can run the examples locally without a cluster or cloud account.
+Both dashboards run Rust in your browser through WebAssembly. Choose a scenario, adjust the inputs and download a JSON report. The same engines are available as command-line tools.
 
 ## Interactive labs
 
