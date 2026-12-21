@@ -7,6 +7,15 @@
 
 I’m a DevOps engineer in Pune. I operate production **EKS and GKE** clusters, automate releases with **Argo CD** and **GitHub Actions**, and investigate incidents using metrics, logs and traces.
 
+## Rust tools for site reliability
+
+| Project | What you can test |
+| --- | --- |
+| [**DrainWise**](https://github.com/saketaj018/drainwise) · [Sample input](https://github.com/saketaj018/drainwise/blob/main/examples/demo.jsonl) | Can the remaining Kubernetes nodes absorb a drained node’s pods? This offline planner checks CPU, memory and zone constraints, then backtracks when a placement blocks another pod. |
+| [**BurnScope**](https://github.com/saketaj018/burnscope) · [Sample input](https://github.com/saketaj018/burnscope/blob/main/examples/demo.jsonl) | Is a service spending its error budget too quickly? This streaming monitor compares four time windows, flags fast and slow burn, and detects gaps in telemetry. |
+
+Both command-line tools read JSON Lines and emit a JSON result for each record. You can run the examples locally without a cluster or cloud account.
+
 ## Interactive labs
 
 Try a failure scenario, change one setting and see how the system responds. All four demos run in your browser with simulated data.
