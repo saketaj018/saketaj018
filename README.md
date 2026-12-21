@@ -1,6 +1,7 @@
 ![Saket Kumar | DevOps and platform engineering](banner.svg)
 
 <p align="center">
+<a href="https://saketaj018.github.io/"><img alt="Explore my portfolio" src="https://img.shields.io/badge/Portfolio-6%20live%20projects-2858ED?style=for-the-badge"></a>
 <a href="https://www.linkedin.com/in/saket-kumar-943095123/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Saket%20Kumar-1265AF?style=for-the-badge"></a>
 <a href="https://leetcode.com/u/saketrock018/"><img alt="LeetCode · saketrock018" src="https://img.shields.io/badge/LeetCode-saketrock018-FFA116?style=for-the-badge"></a>
 </p>
